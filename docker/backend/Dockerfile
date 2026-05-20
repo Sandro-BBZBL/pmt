@@ -9,8 +9,8 @@ COPY prisma/ ./prisma/
 RUN npm install
 COPY backend/ ./backend/
 COPY .env.example ./.env
-RUN cd backend && npx tsc
 RUN npx prisma generate
+RUN cd backend && npx tsc
 
 FROM node:18-alpine
 RUN apk add --no-cache openssl

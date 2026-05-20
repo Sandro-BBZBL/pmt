@@ -1,5 +1,8 @@
 # ⚡ Custom Craft PMT — Project Management Tool
 
+> [!NOTE]
+> **AI Handover Context:** If you are an AI assistant picking up this project, please read the comprehensive technical context, database schemas, and cryptographic definitions in [README_AI.md](file:///c:/Users/Startklar/OneDrive - SBL/Dokumente/CustomCraft/Dashboard_cc/pmt/README_AI.md).
+
 A secure, modern, full-stack project management system built for **Custom Craft**.
 
 **Live URL:** `https://pmt.sbucher.ch`

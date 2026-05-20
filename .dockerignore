@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+frontend/.next
+frontend/out
+backend/dist
+backend/node_modules
+shared/node_modules
+.git
+.gitignore
+.env
+.env.local
+.vscode
+docker-compose.override.yml
+*.md
+Dockerfile
+.dockerignore
